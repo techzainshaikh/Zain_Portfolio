@@ -1,0 +1,3 @@
+# Contact form uploads (personal files, not for repo)
+temp_folder/*
+!temp_folder/.gitkeep
