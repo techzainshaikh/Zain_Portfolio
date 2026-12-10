@@ -10,16 +10,12 @@
     <!-- Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="../../css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="assets/vendor/line-awesome/css/line-awesome.min.css">
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-    <!-- <link rel="stylesheet" href="assets/css/owl.theme.default.min.css"> -->
-    <link rel="stylesheet" href="assets/css/animate.min.css">
-    <link rel="stylesheet" href="assets/css/smooth-scrollbar.css">
-    <link rel="stylesheet" href="assets/css/lightbox.min.css">
 
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
@@ -102,6 +98,11 @@
                         </a>
                     </li>
                     <li>
+                        <a class="scroll-to" href="#portfolio">
+                            <i class="las la-grip-vertical"></i> <span>Portfolio</span>
+                        </a>
+                    </li>
+                    <li>
                         <a class="scroll-to" href="#testimonial">
                             <i class="lar la-comment"></i> <span>Testimonial</span>
                         </a>
@@ -158,6 +159,11 @@
         <li>
             <a class="scroll-to" href="#skills">
                 <span>Skills</span> <i class="las la-shapes"></i>
+            </a>
+        </li>
+        <li>
+            <a class="scroll-to" href="#portfolio">
+                <span>Portfolio</span> <i class="las la-grip-vertical"></i>
             </a>
         </li>
         <li>
@@ -931,17 +937,12 @@
     
 
     <script src="assets/js/jquery.js"></script>
-    <script src="assets/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/owl.carousel.js"></script>
     <script src="assets/js/gsap.min.js"></script>
     <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/ScrollToPlugin.min.js"></script>
-    <script src="assets/js/lightbox.min.js"></script>
     
     <script src="assets/js/main.js"></script>
-    <script src="assets/js/ajax-form.js"></script>
     <script src="assets/js/color.js"></script>
-    <script src="assets/js/vanilla-tilt.js"></script>
     <script type="text/javascript">
         // Get all buttons from the DOM
 
